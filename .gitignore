@@ -1,0 +1,34 @@
+# 🔹 Virtual environment
+venv/
+.env/
+
+# 🔹 Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Logs
+*.log
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 VS Code
+.vscode/
+
+# 🔹 Jupyter (if any)
+.ipynb_checkpoints/
+
+# 🔹 Build files
+dist/
+build/
+*.egg-info/
+
+# 🔹 MLflow (optional if you use later)
+mlruns/
+mlflow.db
+
+# 🔹 Data files (optional for ML projects)
+data/
